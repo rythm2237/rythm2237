@@ -16,7 +16,8 @@ I combine hands-on operations and fulfilment planning experience with independen
 | **Job Match Agent** | AI-assisted job matching, scheduled workflows, email reporting | [Source code & documentation](https://github.com/rythm2237/job-match-agent) |
 | **AI engineering governance & local-first AI** | Evaluation, reliability, security and hybrid AI experimentation | [Case study](PORTFOLIO.md#3-ai-engineering-standards-and-local-first-ai) |
 | **Operational planning & analytics** | Inventory allocation, capacity planning, Power BI reporting | [Case study](PORTFOLIO.md#4-operational-planning-and-analytics) |
-| **Barcode-enabled reporting** | Process automation, digital data capture and user adoption | [Case study](PORTFOLIO.md#5-barcode-enabled-reporting-and-automation-adoption) |
+| **AI Role Path (AI Automation)** | AI career guidance, structured learning pathways and job preparation | [Live website](https://www.airolepath.com/) · [Case study](PORTFOLIO.md#5-ai-role-path) · [Source](https://github.com/rythm2237/AI-positions-roadmap) |
+| **Donya Nail Art** | Business website, interactive portfolio, booking and cloud migration | [Website](https://donya.date/) · [Case study](PORTFOLIO.md#6-donya-nail-art) |
 
 ## What I bring
 

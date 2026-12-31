@@ -32,7 +32,10 @@ Business-focused technology practitioner combining operational experience at IKE
 - **RYTHM Company OS:** AI-native business operating system; governed multi-agent workflows, organizational memory and decision support. [Source repository](https://github.com/rythm2237/Rythm-company-os)
 - **Job Match Agent:** AI-assisted candidate matching, scheduled searches, scoring, email notifications and duplicate prevention. [Source repository](https://github.com/rythm2237/job-match-agent)
 - **AI engineering governance:** centralized standards and evaluation practices for agent projects; private implementation.
-- **Operational digital transformation:** inventory planning decision support, workforce and stock-movement analytics, and barcode-enabled reporting. Employer implementations are confidential.
+- **Operational digital transformation:** inventory planning decision support, workforce and stock-movement analytics. Employer implementations are confidential.
+
+- **AI Role Path (AI Automation):** AI career guidance platform with role-specific roadmaps, learning and job preparation. [Live website](https://www.airolepath.com/) · [Source repository](https://github.com/rythm2237/AI-positions-roadmap)
+- **Donya Nail Art:** customer-facing web application with an interactive portfolio, booking and gallery management; Cloudflare deployment. [Website](https://donya.date/)
 
 ## Skills
 - AI and automation: AI agents, OpenAI API, prompt and workflow design, AI-assisted development, human-in-the-loop workflows, evaluation, Power Apps, Power Automate; foundational n8n.

@@ -46,13 +46,24 @@ These case studies distinguish publicly inspectable independent work from confid
 
 **Disclosure:** Only a generic description of professional experience is provided. Internal data, detailed rules, source code, actual screen captures, business metrics and proprietary materials are excluded.
 
-## 5. Barcode-enabled reporting and automation adoption
-**Professional experience | Process automation | Confidential implementations**
+## 5. AI Role Path
+**Independent project | AI Automation, AI-assisted web development and digital transformation**
 
-**Problem:** Reducing repetitive manual reporting and improving operational visibility.
+**Problem:** People seeking AI-related careers need a structured way to identify suitable roles, understand the skills required, build evidence and prepare to apply.
 
-**Approach:** Scanner-based data capture, reporting and workflow testing; support for warehouse automation rollout and user adoption.
+**Approach:** A web platform with a career directory, role-specific workspaces, structured roadmaps and learning paths, project and portfolio guidance, and job preparation. The platform is developed with Next.js, TypeScript and Vercel. Public beta features and incomplete functionality are distinguished rather than presenting unfinished work as complete.
 
-**My contribution:** Process requirements, tool development/testing, procedure preparation and training support.
+**My contribution:** Product definition, career-workflow and requirements design, AI-assisted implementation, feature integration, testing and deployment coordination.
 
-**Disclosure:** Employer-owned implementation artifacts remain private.
+**Evidence:** [Live website — AI Role Path](https://www.airolepath.com/) · [Public source repository](https://github.com/rythm2237/AI-positions-roadmap).
+
+## 6. Donya Nail Art
+**Web application | Small-business digital transformation | Cloud deployment**
+
+**Problem:** A service business needs a professional public presence, visual portfolio and a structured customer booking experience.
+
+**Approach:** A responsive customer-facing website with service information, interactive gallery, booking and booking-management flows. The application includes administrative content and appointment workflows. The infrastructure migration uses Cloudflare Workers, D1 and R2.
+
+**My contribution:** AI-assisted application development, digital workflow design, integration, testing and cloud migration.
+
+**Evidence:** [Production domain — Donya Nail Art](https://donya.date/). The implementation repository is private; only the customer-facing website is linked. The production domain and migration are documented in the project repository.
