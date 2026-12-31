@@ -1,16 +1,40 @@
-## Hi there 👋
+# Yaser Tayyebialashti
 
-<!--
-**rythm2237/rythm2237** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Automation & Business Solutions · AI-Assisted Development · Digital Transformation
 
-Here are some ideas to get you started:
+Budapest, Hungary | [LinkedIn](https://www.linkedin.com/in/tayyebialashti/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I combine hands-on operations and fulfilment planning experience with independent AI product building. My focus is turning real business problems into useful, tested digital solutions — from workflow automation and analytics to AI-enabled applications.
+
+[**View CV**](CV.md) · [**Download PDF CV**](Yaser_Tayyebialashti_Public_CV.pdf) · [**Explore case studies**](PORTFOLIO.md)
+
+## Selected projects
+
+| Project | Focus | Evidence |
+| --- | --- | --- |
+| **RYTHM Company OS** | Governed multi-agent business operations, decision support, human approvals | [Source code & documentation](https://github.com/rythm2237/Rythm-company-os) |
+| **Job Match Agent** | AI-assisted job matching, scheduled workflows, email reporting | [Source code & documentation](https://github.com/rythm2237/job-match-agent) |
+| **AI engineering governance & local-first AI** | Evaluation, reliability, security and hybrid AI experimentation | [Case study](PORTFOLIO.md#3-ai-engineering-standards-and-local-first-ai) |
+| **Operational planning & analytics** | Inventory allocation, capacity planning, Power BI reporting | [Case study](PORTFOLIO.md#4-operational-planning-and-analytics) |
+| **Barcode-enabled reporting** | Process automation, digital data capture and user adoption | [Case study](PORTFOLIO.md#5-barcode-enabled-reporting-and-automation-adoption) |
+
+## What I bring
+
+- **AI-assisted development (vibe coding):** translate requirements into prototypes, direct AI-assisted implementation, test, integrate and improve.
+- **AI automation:** agent workflows, OpenAI API, human approval controls and evaluation.
+- **Digital transformation:** operational process improvement, stakeholder collaboration, Power BI, Excel and Microsoft Power Platform.
+- **Technology:** GitHub, Supabase/PostgreSQL, Vercel, Cloudflare and Next.js; foundational n8n.
+
+## Career
+
+- Independent AI Product Builder (2026–present)
+- Fulfilment Operations Flow Planner, IKEA (2025–present)
+- Logistics / Fulfilment Co-worker, IKEA (2022–2025)
+
+Business Management and Computer Software education.
+
+## Contact
+
+I welcome conversations about AI automation, AI-assisted product development, business solutions and digital transformation roles. [Connect on LinkedIn](https://www.linkedin.com/in/tayyebialashti/).
+
+*Private and employer-owned project implementations are not exposed. Case studies describe the problem and contribution without disclosing internal data.*
